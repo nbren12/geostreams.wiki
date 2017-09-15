@@ -30,6 +30,13 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 # Spec
 
+[Message format specification](Game-of-Life-Redis-Spec)
+
+# Lessons learned
+
+1. Creating a consistent environment is difficult. Docker is nice, but we struggled getting a containerized game of life process to communicate with the redis server on the host operating system.
+2. 
+
 
 
 
