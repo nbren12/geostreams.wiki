@@ -14,6 +14,8 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 # Demonstration
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zp99wkkFasQ" frameborder="0" allowfullscreen></iframe>
+
 [Conways game of life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). A very simple dynamical system. The rules of the game of life are:
 
 > The universe of the Game of Life is an infinite two-dimensional orthogonal grid of square cells, each of which is in one of two possible states, alive or dead, or "populated" or "unpopulated". Every cell interacts with its eight neighbours, which are the cells that are horizontally, vertically, or diagonally adjacent. At each step in time, the following transitions occur:
