@@ -28,5 +28,9 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 [Bokeh Server](http://35.197.66.213:8889/)
 
+# Spec
+
+
+
 
 
