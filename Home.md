@@ -36,12 +36,13 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 # Lessons learned
 
-1. Creating a consistent environment is difficult. Docker is nice, but we struggled getting a containerized game of life process to communicate with the redis server on the host operating system.
-2. 
+1. Creating a consistent environment is difficult. Docker is nice, but it is difficult getting a containerized game of life process to communicate with the redis server on the host operating system.
 
 # Future work
 
-1. Implement and xarray redis backend.
-
+1. Formalize the communications specs.
+2. Use docker.
+3. Implement and xarray redis backend.
+4. Distributed computing.
 
 
