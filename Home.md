@@ -12,6 +12,11 @@ If 50 vertical levels are used and 6 variables are outputted, then **each snapsh
 
 This implies that some sort of in memory analysis/data reduction is needed before storing anything to disk. Unfortunately, it is can be difficult to write this sort of complicated analyses in Fortran, and the number of scientists who can effectively write fortran code is decreasing with time. **Solution: stream data to an in memory data store. Use a python client to access this data store**.
 
+# Spec
+
+[Message format specification](Game-of-Life-Redis-Spec)
+
+
 # Demonstration
 
 [![](https://img.youtube.com/vi/zp99wkkFasQ/0.jpg)](https://youtu.be/zp99wkkFasQ)
@@ -30,9 +35,6 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 [Bokeh Server](http://35.197.66.213:8889/)
 
-# Spec
-
-[Message format specification](Game-of-Life-Redis-Spec)
 
 # Lessons learned
 
