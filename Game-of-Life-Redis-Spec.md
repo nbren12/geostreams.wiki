@@ -4,8 +4,6 @@ Here's the message spec:
 
 Message passing
 ```
-## 
-
 ## Custom message passing
 
 # each message will have the following structure, representing a complete time step
