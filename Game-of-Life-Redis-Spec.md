@@ -14,4 +14,6 @@ Here's the message spec:
 #    [bytes]    = a long string of bytes representing the game board at this time step.
 #                 The string of bytes represents a series of 4-byte ints.
   
+# Pub/Sub Model
 
+This model serves the use case where there are multiple consumers to the time-step 
