@@ -2,8 +2,12 @@ We're using Redis as a key-value store and cache.
 
 Here's the message spec:
 
-Custom message passing
+Message passing
 ```
+## 
+
+## Custom message passing
+
 # each message will have the following structure, representing a complete time step
 # from the game of life.
 "A:[timestep]": {"dimension": "[x],[y]",
