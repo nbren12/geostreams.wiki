@@ -17,3 +17,5 @@ Here's the message spec:
 # Pub/Sub Model
 
 This model serves the use case where there are multiple consumers to the time-step 
+
+[![Alt text for your video](https://img.youtube.com/vi/T-D1KVIuvjA/0.jpg)](http://www.youtube.com/watch?v=T-D1KVIuvjA)
