@@ -1,5 +1,6 @@
 We're using Redis as a key-value store and cache.
 
+![](https://raw.githubusercontent.com/nbren12/geostreams/master/images/redis-data-structures.png)
 Here's the message spec:
 
 Message passing
