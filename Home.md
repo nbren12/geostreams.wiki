@@ -14,7 +14,7 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 
 # Demonstration
 
-![](https://youtube.com/vi/https://youtu.be/zp99wkkFasQ/0.jpg)
+![](https://youtube.com/vi/zp99wkkFasQ/0.jpg)
 
 [Conways game of life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life). A very simple dynamical system. The rules of the game of life are:
 
