@@ -37,7 +37,9 @@ This implies that some sort of in memory analysis/data reduction is needed befor
 1. Creating a consistent environment is difficult. Docker is nice, but we struggled getting a containerized game of life process to communicate with the redis server on the host operating system.
 2. 
 
+# Future work
 
+1. Implement and xarray redis backend.
 
 
 
