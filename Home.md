@@ -1,4 +1,4 @@
 Welcome to the geostreams wiki!
 
-![](https://github.com/nbren12/geostreams/raw/master/doc/flowchart.svg)
+![](https://raw.githubusercontent.com/nbren12/geostreams/master/doc/flowchart.svg?sanitize=True)
 
