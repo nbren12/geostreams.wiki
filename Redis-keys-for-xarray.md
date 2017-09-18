@@ -17,3 +17,4 @@ void xr_put_att(redisContext *c, char *key, char * name,
                 void * val_ptr, char * dtype);
 ```
 
+Writing the dimension information can already be done with `redis_push`.
