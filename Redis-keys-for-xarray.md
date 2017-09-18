@@ -11,8 +11,9 @@ A structure like this would be pretty easy to parse from redis into xarray.
 
 A potential function for this in C could be given by
 
-```
-void xr_push(redisContext *c, char *key, char *dims, char *coords)
-void xr_put_att(redisContext *c, char *key, char * name, void * val_ptr char * dtype);
+```c
+void xr_push(redisContext *c, char *key, char *dims, char *coords);
+void xr_put_att(redisContext *c, char *key, char * name,
+                void * val_ptr, char * dtype);
 ```
 
